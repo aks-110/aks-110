@@ -7,7 +7,6 @@
 <p align="center">
 🎓 B.Tech CSE @ NIT Hamirpur <br>
 💻 Building Scalable Applications & Distributed Systems <br>
-🧠 800+ DSA Problems Solved <br>
 ⚡ Passionate about Software Engineering, Backend Development & System Design
 </p>
 
@@ -166,33 +165,19 @@ System Design             ████████████████     8
 
 ```
 
-## 📈 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aks-110&show_icons=true&rank_icon=github" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aks-110" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aks-110&layout=compact" />
-</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-💼 LinkedIn: YOUR_LINKEDIN_URL
+💼 LinkedIn: https://www.linkedin.com/in/aks110/
 
 💻 GitHub: https://github.com/aks-110
 
-🏆 LeetCode: YOUR_LEETCODE_URL
+🏆 LeetCode: https://leetcode.com/u/_aks_110_/
 
-⚔️ Codeforces: YOUR_CODEFORCES_URL
-
-📧 Email: YOUR_EMAIL
+📧 Email: aksfromup93@gmail.com
 
 ---
 
