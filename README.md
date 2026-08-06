@@ -6,31 +6,31 @@
 
 <p align="center">
 🎓 B.Tech CSE @ NIT Hamirpur <br>
-💻 Building Scalable Applications & Distributed Systems <br>
-⚡ Passionate about Software Engineering, Backend Development & System Design
+💻 Building Scalable Full Stack Applications & Backend Systems <br>
+⚡ Passionate about Software Engineering, System Design & Distributed Systems
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aks-110&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=aks-110&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
 </p>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
 🎓 **B.Tech in Computer Science & Engineering**  
 📍 National Institute of Technology Hamirpur (2023 – 2027)  
-📊 CGPA: **8.64**
+📊 **CGPA:** 8.64
 
-💻 I am a passionate **Software Engineering Enthusiast** who enjoys building scalable applications, backend systems, and developer-focused products.
+💻 I'm a Software Engineering enthusiast passionate about designing scalable applications, building robust backend systems, and developing modern full-stack web applications.
 
-⚡ I love solving challenging algorithmic problems, exploring distributed systems, and designing efficient software architectures.
+I enjoy solving real-world engineering problems using efficient algorithms, distributed systems, cloud technologies, and clean software architecture.
 
-🎯 Current Focus:
+### 🎯 Current Focus
 
-- Software Engineering
 - Full Stack Development
 - Backend Engineering
+- Software Engineering
 - Distributed Systems
 - System Design
 - Cloud Technologies
@@ -38,47 +38,59 @@
 
 ---
 
-## 🛠️ Tech Stack
+# 💻 Tech Stack
 
-### 💻 Languages
+## Languages
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
-### 🎨 Frontend
+---
+
+## Frontend
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss)
 
-### ⚙️ Backend
+---
+
+## Backend
 
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
 ![ExpressJS](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
 
-### 🗄️ Databases
+---
+
+## Databases
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
 
-### 🔐 Authentication & Security
+---
+
+## Authentication & Security
 
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge)
 ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge)
 ![bcrypt](https://img.shields.io/badge/bcrypt-2E8B57?style=for-the-badge)
 
-### ☁️ Cloud & DevOps
+---
+
+## Cloud & DevOps
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
 ![BullMQ](https://img.shields.io/badge/BullMQ-FF6C37?style=for-the-badge)
 
-### 🧰 Tools
+---
+
+## Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
@@ -87,51 +99,56 @@
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 🔹 SecureShare — Distributed File Storage Transfer System
+## 🚪 CampusPass — Smart Campus Gate Pass Management System
 
-A scalable cloud-based file-sharing platform built using React.js, Node.js, MongoDB, Redis, BullMQ, AWS S3, and Backblaze B2.
+A scalable MERN-based digital gate pass platform for colleges featuring secure approval workflows, QR-based verification, and AI-assisted student support.
 
-**Key Highlights**
+### Highlights
+
+- 4 Role-Based Modules
+- 25+ REST APIs
+- JWT + RBAC Authentication
+- HMAC-SHA256 QR Verification
+- Socket.io Real-Time Notifications
+- AI Chatbot Integration
+- Supports 10K+ Gate Logs
+
+---
+
+## ☁️ SecureShare — Distributed File Storage Transfer System
+
+A cloud-native secure file sharing platform designed using React, Node.js, MongoDB, Redis, BullMQ, AWS S3, and Backblaze B2.
+
+### Highlights
+
 - S3 Multipart Uploads
 - Presigned URL Architecture
-- Redis-Based Rate Limiting
-- BullMQ Background Processing
+- Redis Rate Limiting
+- BullMQ Background Jobs
 - Automated File Cleanup
 - Secure File Sharing
+- MongoDB Query Optimization
 
 ---
 
-### 🔹 TPO Placement Management Portal
+## 🏨 QuickStay — Full Stack Hotel Booking Platform
 
-A collaborative placement automation platform for managing students, recruiters, applications, and placement workflows.
+A hotel booking platform supporting secure authentication, online payments, booking management, and optimized media storage.
 
-**Key Highlights**
-- Real-Time Dashboards
-- Socket.io Integration
-- Redis & BullMQ Job Processing
-- Web Scraping Pipelines
-- Database Query Optimization
-- Scalable Backend Architecture
+### Highlights
 
----
-
-### 🔹 QuickStay — Full Stack Hotel Booking Platform
-
-A modern hotel reservation platform with secure authentication, online payments, booking management, and dynamic pricing.
-
-**Key Highlights**
-- Stripe Payment Integration
+- Razorpay Payment Gateway
 - Clerk Authentication
-- Dynamic Pricing Engine
-- Docker Deployment
-- Cloudinary Media Storage
-- Transactional Email System
+- RBAC
+- Cloudinary Integration
+- Booking Confirmation Emails
+- MongoDB Aggregation & Indexing
 
 ---
 
-## 🧠 Core CS Knowledge
+# 📚 Core Computer Science
 
 - Data Structures & Algorithms
 - Object-Oriented Programming
@@ -143,41 +160,44 @@ A modern hotel reservation platform with secure authentication, online payments,
 
 ---
 
-## 🏆 Achievements
+# 🏆 Achievements
 
-🥇 Solved **800+ DSA Problems** across LeetCode & Codeforces
+🥇 Solved **1000+ DSA Problems** across LeetCode, Codeforces & GFG
 
-🏅 Secured **Top 3 Position** in a College-Level Coding Contest
+🏅 Semi-Finalist — **Flipkart GRiD 8.0 (2026)**
 
-📈 Regular Participant in Competitive Programming Contests
+🏆 Secured **Top 3 Position** in a College-Level Coding Contest
 
-🎯 Strong Problem-Solving and Analytical Skills
+📈 Active Competitive Programmer
 
 ---
 
-## 📚 Currently Learning
+# 📖 Currently Learning
 
 ```text
 Software Engineering      ████████████████████ 95%
 Data Structures & Algo    ████████████████████ 95%
 Backend Development       ██████████████████   90%
-System Design             ████████████████     80%
-
+System Design             ████████████████     85%
+Cloud Technologies        ███████████████      80%
+Distributed Systems       █████████████        75%
 ```
-
-
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
-💼 LinkedIn: https://www.linkedin.com/in/aks110/
+💼 **LinkedIn**  
+https://linkedin.com/in/aks110
 
-💻 GitHub: https://github.com/aks-110
+💻 **GitHub**  
+https://github.com/aks-110
 
-🏆 LeetCode: https://leetcode.com/u/_aks_110_/
+🏆 **LeetCode**  
+https://leetcode.com/u/_aks_110_/
 
-📧 Email: aksfromup93@gmail.com
+📧 **Email**  
+aksfromup93@gmail.com
 
 ---
 
